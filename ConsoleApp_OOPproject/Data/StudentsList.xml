@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfStudent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Student>
+    <Name>Liza</Name>
+    <RollNumber>1</RollNumber>
+    <Grade>A</Grade>
+  </Student>
+  <Student>
+    <Name>Liza</Name>
+    <RollNumber>2</RollNumber>
+    <Grade>C</Grade>
+  </Student>
+  <Student>
+    <Name>Jaba</Name>
+    <RollNumber>3</RollNumber>
+    <Grade>B</Grade>
+  </Student>
+</ArrayOfStudent>
